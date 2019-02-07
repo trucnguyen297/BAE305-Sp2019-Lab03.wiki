@@ -50,6 +50,7 @@ The lab of this goal was to use simulation software and physical components to v
 6. Repeat for current (KCL). Make sure that the settings and wires are set to measure current! Also, make sure that you measure current by creating a break in the circuit and putting probes on either end of the break. 
 
 * Part 3 - Potentiometer
+
 Think and work through the questions provided and fill out the table below.
 
 * Part 4 -TinkerCAD

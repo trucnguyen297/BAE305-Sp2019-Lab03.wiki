@@ -36,14 +36,22 @@ Part 2:
 # Discussion
 While conducting part 1 and using the Current DMM, we ran into some problems that the Current DMM was dis-functioning with us realizing. This is why there are quite big gap and consistent measured current running through each resistors in circuit 1. 
 * Part 1: Question 1: Currents entering and leaving a node:
-I2 = I3, I7 = I8
-I1 = I2 + I4 + I5
+
+I2 = I3, I7 = I8 
+
+I1 = I2 + I4 + I5 
+
 I5 = I6 + I7
 * Part 2: Question 2: Voltages drop in each branch:
+
 V23 = V2 + V3
+
 V23 = V4
+
 V78 = V7 + V8
+
 V78 = V6
+
 Other branches do not have the same voltage because of voltage drop at each resistors it goes through.     
 * Part 3:
 When the sensor reads 3.63V, the sensor resistance is 14291.339 Ohm.

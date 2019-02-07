@@ -103,7 +103,6 @@ Part 2:
 ![](https://raw.githubusercontent.com/trucnguyen297/BAE305-Sp2019-Lab03/master/Circuit%202%2C%20result%201a.png)
 
 (KVL)
-
 ![](https://raw.githubusercontent.com/trucnguyen297/BAE305-Sp2019-Lab03/master/Circuit%202%2C%20result%202.png)
 
 # Discussion
@@ -128,6 +127,9 @@ V78 = V6
 Other branches do not have the same voltage because of voltage drop at each resistors it goes through.     
 * Part 3:
 When the sensor reads 3.63V, the sensor resistance is 14291.339 Ohm.
+
 When the sensor reads 0.354V, the sensor resistance is 1393.7 Ohm.
+
 When the sensor reads 1.09V, the sensor resistance is 4291.134 Ohm.
+
 If the maximum current for the sensor is 0.4 mA, the sensor still can work with circuit. Maximum current for this circuit is 0.254 mA.

@@ -126,6 +126,7 @@ V78 = V6
 
 Other branches do not have the same voltage because of voltage drop at each resistors it goes through.     
 * Part 3:
+
 When the sensor reads 3.63V, the sensor resistance is 14291.339 Ohm.
 
 When the sensor reads 0.354V, the sensor resistance is 1393.7 Ohm.

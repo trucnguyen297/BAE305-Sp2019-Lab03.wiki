@@ -17,6 +17,7 @@ The lab of this goal was to use simulation software and physical components to v
 3. Create the circuit below. 
 
 ![](https://github.com/trucnguyen297/BAE305-Sp2019-Lab03/blob/master/Lab3_Circuit1.jpg)
+
 4. Click run. 
 5. Open the report tab.
 6. Record voltages and currents for the requested in the table below in the Simulated Column.

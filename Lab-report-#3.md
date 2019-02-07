@@ -21,7 +21,7 @@ I am now including an image as an example:
 # Test Equipment
 List multimeters and other equipment used for testing and creating results.
 # Test Procedures
-How did you test the system to get your results
+Referred to Assembly Procedure
 # Test Results
 Part 1:
 
@@ -32,5 +32,21 @@ Part 2:
 
 ![](https://raw.githubusercontent.com/trucnguyen297/BAE305-Sp2019-Lab03/master/Circuit%202%2C%20result%201a.png)
 ![](https://raw.githubusercontent.com/trucnguyen297/BAE305-Sp2019-Lab03/master/Circuit%202%2C%20result%202.png)
+
 # Discussion
-Did you make any design decisions that had an impact on the results? How did they impact the results? What do the results mean?
+While conducting part 1 and using the Current DMM, we ran into some problems that the Current DMM was dis-functioning with us realizing. This is why there are quite big gap and consistent measured current running through each resistors in circuit 1. 
+Part 1: Question 1: Currents entering and leaving a node:
+I2 = I3, I7 = I8
+I1 = I2 + I4 + I5
+I5 = I6 + I7
+Part 2: Question 2: Voltages drop in each branch:
+V23 = V2 + V3
+V23 = V4
+V78 = V7 + V8
+V78 = V6
+Other branches do not have the same voltage because of voltage drop at each resistors it goes through.     
+Part 3:
+When the sensor reads 3.63V, the sensor resistance is 14291.339 Ohm.
+When the sensor reads 0.354V, the sensor resistance is 1393.7 Ohm.
+When the sensor reads 1.09V, the sensor resistance is 4291.134 Ohm.
+If the maximum current for the sensor is 0.4 mA, the sensor still can work with circuit. Maximum current for this circuit is 0.254 mA.

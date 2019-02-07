@@ -25,6 +25,6 @@ How did you test the system to get your results
 # Test Results
 Part 1:
 ![](https://github.com/trucnguyen297/BAE305-Sp2019-Lab03/blob/master/Circuit%201,%20result%201.png?raw=true)
-
+![](https://raw.githubusercontent.com/trucnguyen297/BAE305-Sp2019-Lab03/master/Circuit%201%2C%20result%202.png)
 # Discussion
 Did you make any design decisions that had an impact on the results? How did they impact the results? What do the results mean?

@@ -131,3 +131,4 @@ When the sensor reads 0.354V, the sensor resistance is 1393.7 Ohm.
 When the sensor reads 1.09V, the sensor resistance is 4291.134 Ohm.
 
 If the maximum current for the sensor is 0.4 mA, the sensor still can work with circuit. Maximum current for this circuit is 0.254 mA.
+![](https://github.com/trucnguyen297/BAE305-Sp2019-Lab03/blob/master/Work.jpg)

@@ -15,6 +15,7 @@ The lab of this goal was to use simulation software and physical components to v
 1. Open PartSim.com
 2. Create a new project.
 3. Create the circuit below. 
+
 ![](https://github.com/trucnguyen297/BAE305-Sp2019-Lab03/blob/master/Lab3_Circuit1.jpg)
 4. Click run. 
 5. Open the report tab.
@@ -24,6 +25,7 @@ The lab of this goal was to use simulation software and physical components to v
 1. Grab a DC voltage source, a breadboard, some wires, and the resistors valued 1K, 2.2K, and 5.1K.
 2. Wire the circuit as shown 
 
+![](https://github.com/trucnguyen297/BAE305-Sp2019-Lab03/blob/master/Circuit1.jpg)
 3. Set the voltage to the given voltage.
 4. Grab a digital multimeter. Make sure that the settings are set to measure voltage! 
 5. Measure the voltages across the components listed in the table above under measured currents. Make sure to measure the voltages by placing the DMM probes on either side of the component while still connected to the circuit.
@@ -43,12 +45,14 @@ The lab of this goal was to use simulation software and physical components to v
 1. Grab a DC voltage source, a breadboard, some wires, and the resistors valued 4.7K, 220, 6.8K, 10K, 2.2K, 470K, 3.3K, and 1K.
 2. Wire the circuit as shown.
 
+![](https://github.com/trucnguyen297/BAE305-Sp2019-Lab03/blob/master/Circuit2.jpg)
 3. Set the voltage to the given voltage
 4. Grab a digital multimeter. Make sure that the settings are set to measure voltage! 
 5. Measure the voltages (KVL) across the components listed in the table above under measured currents. Make sure to measure the voltages by placing the DMM probes on either side of the component while still connected to the circuit.
 
 6. Repeat for current (KCL). Make sure that the settings and wires are set to measure current! Also, make sure that you measure current by creating a break in the circuit and putting probes on either end of the break. 
 
+![](https://github.com/trucnguyen297/BAE305-Sp2019-Lab03/blob/master/CurrentCircuit1.jpg)
 * Part 3 - Potentiometer
 
 Think and work through the questions provided and fill out the table below.

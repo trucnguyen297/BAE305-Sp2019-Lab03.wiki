@@ -92,7 +92,7 @@ Think and work through the questions provided and fill out the table below.
 Referred to Assembly Procedure.
 
 # Test Results
-Part 1:
+Part 1: Note that the measured currents are not correct due to a blown fuse in the digital multimeter. 
 
 ![](https://github.com/trucnguyen297/BAE305-Sp2019-Lab03/blob/master/Circuit%201,%20result%201.png?raw=true)
 ![](https://raw.githubusercontent.com/trucnguyen297/BAE305-Sp2019-Lab03/master/Circuit%201%2C%20result%202.png)

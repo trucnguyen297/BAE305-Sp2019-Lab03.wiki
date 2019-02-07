@@ -85,9 +85,12 @@ Think and work through the questions provided and fill out the table below.
 ![](https://github.com/trucnguyen297/BAE305-Sp2019-Lab03/blob/master/Part4.jpg)
 
 # Test Equipment
-List multimeters and other equipment used for testing and creating results.
+* Digital Multimeter (for build testing)
+* Partsim (for simulation testing)
+
 # Test Procedures
-Referred to Assembly Procedure
+Referred to Assembly Procedure.
+
 # Test Results
 Part 1:
 

@@ -97,12 +97,10 @@ Part 1: Note that the measured currents are not correct due to a blown fuse in t
 ![](https://github.com/trucnguyen297/BAE305-Sp2019-Lab03/blob/master/Circuit%201,%20result%201.png?raw=true)
 ![](https://raw.githubusercontent.com/trucnguyen297/BAE305-Sp2019-Lab03/master/Circuit%201%2C%20result%202.png)
 
-Part 2:
+Part 2: The first table is for KCL and the second table is for KVL. 
 
-(KCL)
 ![](https://raw.githubusercontent.com/trucnguyen297/BAE305-Sp2019-Lab03/master/Circuit%202%2C%20result%201a.png)
 
-(KVL)
 ![](https://raw.githubusercontent.com/trucnguyen297/BAE305-Sp2019-Lab03/master/Circuit%202%2C%20result%202.png)
 
 # Discussion

@@ -2,8 +2,7 @@
 
 # By: Kayla Danicki and Truc Nguyen
 # Summary
-Lab goal; summary of work performed; summary of outcome
-Lab 1 will be somewhat different since this is an introduction to the equipment.
+The lab of this goal was to use simulation software and physical components to verify Kirchhoff's Voltage Law (KVL) and Kirchoff's Current Law (KCL). Through both methods, the results should be the same. Also, the goal was to apply Thevenin's theorem and the superposition theorem to analyze electrical circuits.  
 # Materials
 List materials used in the lab (not the testing equipment, but that used to build the lab project)
 # Assembly Procedures

@@ -1,4 +1,4 @@
-# Lab 3 -
+# Lab 3 - Circuit Analysis-KVL, KCL, Simulation
 
 # By: Kayla Danicki and Truc Nguyen
 # Summary

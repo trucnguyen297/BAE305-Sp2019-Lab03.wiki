@@ -11,56 +11,13 @@ The lab of this goal was to use simulation software and physical components to v
 * Listed Values Resistors
 * Digital Multimeter (DMM)
 # Assembly Procedures
-* Simulation: Series Circuit 
-1. Open PartSim.com
-2. Create a new project.
-3. Create the circuit below. 
-
-4. Click run. 
-5. Open the report tab.
-6. Record voltages and currents for the requested in the table below in the Simulated Column.
-
-* Build: Series Circuit 
-1. Grab a DC voltage source, a breadboard, some wires, and the resistors valued 1K, 2.2K, and 5.1K.
-2. Wire the circuit as shown 
-
-3. Set the voltage to the given voltage.
-4. Grab a digital multimeter. Make sure that the settings are set to measure voltage! 
-5. Measure the voltages across the components listed in the table above under measured currents. Make sure to measure the voltages by placing the DMM probes on either side of the component while still connected to the circuit.
-
-6. Repeat for current. Make sure that the settings and wires are set to measure current! Also, make sure that you measure current by creating a break in the circuit and putting probes on either end of the break. 
-
-* Simulation: Parallel Circuit 
-1. Open Partsim.com
-2. Create a new project
-3. Create the circuit below.
-
-4. Click run.
-5. Open the report tab. 
-6. Record voltages and currents for the requested in the table below in the Simulated Column. 
-
-* Build: Parallel Circuit
-1. Grab a DC voltage source, a breadboard, some wires, and the resistors valued 4.7K, 220, 6.8K, 10K, 2.2K, 470K, 3.3K, and 1K.
-2. Wire the circuit as shown.
-
-3. Set the voltage to the given voltage
-4. Grab a digital multimeter. Make sure that the settings are set to measure voltage! 
-5. Measure the voltages (KVL) across the components listed in the table above under measured currents. Make sure to measure the voltages by placing the DMM probes on either side of the component while still connected to the circuit.
-
-6. Repeat for current (KCL). Make sure that the settings and wires are set to measure current! Also, make sure that you measure current by creating a break in the circuit and putting probes on either end of the break. 
-
-* Part 3 - Potentiometer
-Think and work through the questions provided and fill out the table below.
-
-* Part 4 -TinkerCAD
-1. Login and open TinkerCAD circuits.
-2. Start a simulation. 
-3. Open the components drop down.
-4. Click Starters.
-5. Click Arduino
-6. Select Blink
-7. Find and run the starter analog input. 
-
+Provide basic summary of steps performed in lab (Do not copy and paste from lab assignment.) The important part here is to provide detail that you had to develop in the lab which will be more important in later labs.
+You must include Schematics, Engineering Drawings, and Programming if appropriate in this section.
+1. This is step 1.
+2. This is step 2.
+3. This is step 3.
+I am now including an image as an example: 
+![](https://github.com/joedvorak/BAE305-Sp19-Lab1/blob/master/Repository%20Creation.png)
 # Test Equipment
 List multimeters and other equipment used for testing and creating results.
 # Test Procedures
@@ -68,6 +25,6 @@ How did you test the system to get your results
 # Test Results
 Part 1:
 ![](https://github.com/trucnguyen297/BAE305-Sp2019-Lab03/blob/master/Circuit%201,%20result%201.png?raw=true)
-![](https://raw.githubusercontent.com/trucnguyen297/BAE305-Sp2019-Lab03/master/Lab%203%2C%20result.jpg)
+
 # Discussion
 Did you make any design decisions that had an impact on the results? How did they impact the results? What do the results mean?

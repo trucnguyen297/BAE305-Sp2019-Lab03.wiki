@@ -30,6 +30,7 @@ Part 1:
 
 Part 2:
 
+![](https://raw.githubusercontent.com/trucnguyen297/BAE305-Sp2019-Lab03/master/Circuit%202%2C%20result%201a.png)
 ![](https://raw.githubusercontent.com/trucnguyen297/BAE305-Sp2019-Lab03/master/Circuit%202%2C%20result%202.png)
 # Discussion
 Did you make any design decisions that had an impact on the results? How did they impact the results? What do the results mean?

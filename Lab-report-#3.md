@@ -100,7 +100,6 @@ Part 1: Note that the measured currents are not correct due to a blown fuse in t
 Part 2: The first table is for KCL and the second table is for KVL. 
 
 ![](https://raw.githubusercontent.com/trucnguyen297/BAE305-Sp2019-Lab03/master/Circuit%202%2C%20result%201a.png)
-
 ![](https://raw.githubusercontent.com/trucnguyen297/BAE305-Sp2019-Lab03/master/Circuit%202%2C%20result%202.png)
 
 # Discussion

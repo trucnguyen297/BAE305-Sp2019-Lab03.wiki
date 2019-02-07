@@ -27,6 +27,7 @@ The lab of this goal was to use simulation software and physical components to v
 2. Wire the circuit as shown 
 
 ![](https://github.com/trucnguyen297/BAE305-Sp2019-Lab03/blob/master/Circuit1.jpg)
+
 3. Set the voltage to the given voltage.
 4. Grab a digital multimeter. Make sure that the settings are set to measure voltage! 
 5. Measure the voltages across the components listed in the table above under measured currents. Make sure to measure the voltages by placing the DMM probes on either side of the component while still connected to the circuit.

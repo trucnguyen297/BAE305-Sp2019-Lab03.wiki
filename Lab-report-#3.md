@@ -4,7 +4,12 @@
 # Summary
 The lab of this goal was to use simulation software and physical components to verify Kirchhoff's Voltage Law (KVL) and Kirchoff's Current Law (KCL). Through the use of both methods, the results of the KVL and the KCL should be the same. Also, the goal was to apply Thevenin's theorem and the superposition theorem to analyze electrical circuits.  
 # Materials
-List materials used in the lab (not the testing equipment, but that used to build the lab project)
+* Access to Partsim
+* DC Voltage Source 
+* Breadboard
+* Wires
+* Listed Values Resistors
+* Digital Multimeter (DMM)
 # Assembly Procedures
 Provide basic summary of steps performed in lab (Do not copy and paste from lab assignment.) The important part here is to provide detail that you had to develop in the lab which will be more important in later labs.
 You must include Schematics, Engineering Drawings, and Programming if appropriate in this section.

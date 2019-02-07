@@ -39,7 +39,7 @@ The lab of this goal was to use simulation software and physical components to v
 5. Open the report tab. 
 6. Record voltages and currents for the requested in the table below in the Simulated Column. 
 
-*Build: Parallel Circuit
+* Build: Parallel Circuit
 1. Grab a DC voltage source, a breadboard, some wires, and the resistors valued 4.7K, 220, 6.8K, 10K, 2.2K, 470K, 3.3K, and 1K.
 2. Wire the circuit as shown.
 
